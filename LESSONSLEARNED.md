@@ -29,3 +29,10 @@ Unlike `CHATHISTORY.md`, this file should keep only reusable lessons that should
 - Public posts name public repositories only, and carry no hostnames, addresses, tokens or personal details; grep the
   draft for them before the pull request.
 - Check every claim against the repositories' own history before publishing, and soften anything subjective.
+
+### 2026-11-30 — Portfolio posts need a story, not a quota
+
+- Do not publish a post merely to satisfy a weekly cadence. If there is no meaningful, source-backed story, skip the week.
+- Inspect the relevant public project repositories rather than limiting evidence to this site's maintenance history.
+- Build posts around the problem, stakes, surprises, decisions, and demonstrated result; factual writing can still convey why the work mattered.
+- Avoid posts about blog machinery, metadata, or repository boundaries unless the work produced a genuinely useful lesson beyond this site's own upkeep.
