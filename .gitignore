@@ -36,3 +36,5 @@ CLAUDE.md
 .tachometer/
 
 /REFS-LOCAL.md
+
+__pycache__/
