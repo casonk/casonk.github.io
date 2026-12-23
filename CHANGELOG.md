@@ -1,3 +1,7 @@
+## Unreleased
+
+- Stop publishing repository-internal files (agent guides, backlog, `docs/`, `scripts/`) as site pages.
+
 ## [3.4.2](https://github.com/mmistakes/minimal-mistakes/releases/tag/3.4.2)
 
 ### Enhancements

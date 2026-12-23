@@ -39,6 +39,13 @@ include:
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
+  - AGENTS.md
+  - BACKLOG.md
+  - CHATHISTORY.md
+  - LESSONSLEARNED.md
+  - REFS-LOCAL.md
+  - REFS-PUBLIC.md
+  - SECURITY.md
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
@@ -60,14 +67,17 @@ exclude:
   - files/paper1.pdf
   - files/paper2.pdf
   - files/paper3.pdf
+  - docs
   - gulpfile.js
   - log
   - markdown_generator
   - node_modules
   - package.json
+  - scripts
   - talkmap
   - talkmap.ipynb
   - talkmap.py
+  - tests
   - tmp
   - vendor
   - _pages/archive-layout-with-content.md

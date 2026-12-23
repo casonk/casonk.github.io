@@ -36,3 +36,9 @@ Unlike `CHATHISTORY.md`, this file should keep only reusable lessons that should
 - Inspect the relevant public project repositories rather than limiting evidence to this site's maintenance history.
 - Build posts around the problem, stakes, surprises, decisions, and demonstrated result; factual writing can still convey why the work mattered.
 - Avoid posts about blog machinery, metadata, or repository boundaries unless the work produced a genuinely useful lesson beyond this site's own upkeep.
+
+### 2026-12-23 — GitHub Pages renders Markdown without front matter
+
+- The hosted build publishes every root and subdirectory Markdown file unless `_config.yml` excludes it, so
+  agent guides, the backlog and `docs/` were live pages. Exclude each new internal file or directory;
+  `tests/test_published_files.py` checks root Markdown and the internal directories.
