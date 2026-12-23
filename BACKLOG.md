@@ -18,6 +18,12 @@ Mark items `[x]` when complete and move them to Done.
   talk date (the CV says Winter 2023, the site says April 2024). Clear out
   leftover theme sample pages and posts, then review the layout and styling.
   When done, restore the website link in the CV header.
+  Done 2026-12-23: theme sample pages, posts, collections and images removed;
+  internal files (agent guides, backlog, `docs/`, `scripts/`) no longer
+  published; home, CV, projects and talks pages checked at desktop and phone
+  widths with no overflow or broken images. **Requires human:** supply or approve
+  the current CV facts to publish (roles, skills, talks, publications, portfolio),
+  confirm the EcoCAR talk date, then restore the CV header link after the site is live.
 
 - [ ] [manual:2026-10-15] **Ask GitHub Support to purge pre-rewrite commits** — this
   repository's published history was rewritten (most recently on 2026-10-15,
@@ -26,7 +32,8 @@ Mark items `[x]` when complete and move them to Done.
   of earlier pull requests, until Support garbage-collects them. The request
   is filed once for the whole portfolio from traction-control's backlog; mark
   this done when an old hash returns 404 here. Never push an old clone's
-  history back.
+  history back. Old commits still reachable through `refs/pull/*` on 2026-12-23.
+  **Requires human:** file the portfolio-wide GitHub Support purge request and confirm old commits return 404.
 
 ## In Progress
 
